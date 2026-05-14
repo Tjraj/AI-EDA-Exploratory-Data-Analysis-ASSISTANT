@@ -1,0 +1,8 @@
+pandas
+matplotlib
+seaborn
+streamlit
+groq
+python-dotenv
+fpdf2
+openpyxl
