@@ -1,30 +1,39 @@
-# 🧠 AI-Powered EDA Assistant
+# AI EDA Assistant — Exploratory Data Analysis
 
-Upload any CSV or Excel file and get instant AI-generated insights powered by Groq (Llama 3).
 
-## Features
-- Auto data profiling
-- Visual charts — distributions, correlations, missing values
-- AI-generated business insights
-- Ask questions about your data in plain English
-- Download insights as TXT or PDF
+[Live App](https://sraj-ai-eda-assistant.streamlit.app)
 
-## How to Run
+# Business Problem
+Exploratory data analysis typically takes hours of manual coding. This tool automates the entire EDA process — upload any CSV and get instant visualisations, statistical summaries, and AI-generated insights in seconds.
 
-### Step 1 — Clone the project
-git clone https://github.com/Tjraj/AI-EDA-exploratory-data-analysis-ASSISTANT.git
-cd AI-EDA-exploratory-data-analysis-ASSISTANT
+# What It Does
+- Upload any CSV file
+- Automated Profiling — Row counts, null analysis, data types, value distributions
+- Visualisations — Auto-generated charts: histograms, correlation heatmaps, bar charts, scatter plots
+- Statistical Summary — Mean, median, std, min, max, percentiles per column
+- AI Insights — OpenRouter AI generates plain-English findings and recommendations
 
-### Step 2 — Install libraries
+# Tech Stack
+| Tool | Purpose |
+
+| Python | Core logic |
+| Streamlit | Web application |
+| pandas | Data manipulation |
+| matplotlib / seaborn | Visualisations |
+| OpenRouter AI | Natural language insight generation |
+
+# Key Features
+- Zero coding required — upload and analyse instantly
+- Handles any CSV regardless of structure
+- AI explains what the data shows in plain English
+- Downloadable analysis results
+
+# How to Run Locally
+```bash
+git clone https://github.com/Tjraj/AI-EDA-Exploratory-Data-Analysis-ASSISTANT
+cd AI-EDA-Exploratory-Data-Analysis-ASSISTANT
 pip install -r requirements.txt
-
-### Step 3 — Add your API key
-Create a .env file and add:
-GROQ_API_KEY=your_groq_key_here
-Get a free key at https://console.groq.com
-
-### Step 4 — Run the app
 streamlit run app.py
+```
 
-## Tech Stack
-Python · Pandas · Matplotlib · Seaborn · Streamlit · Groq API · FPDF
+
